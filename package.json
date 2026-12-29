@@ -1,0 +1,8 @@
+{
+  "name": "ascendant-sidereal-reference",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Local Sidereal Time (LST) and eastern horizon Ascendant ecliptic longitude reference utilities.",
+  "main": "src/ascendant.mjs",
+  "license": "MIT"
+}

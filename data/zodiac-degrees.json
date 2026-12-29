@@ -1,0 +1,65 @@
+{
+  "obliquityJ2000Deg": 23.4392911,
+  "signs": [
+    {
+      "sign": "Aries",
+      "startDeg": 0,
+      "endDeg": 30
+    },
+    {
+      "sign": "Taurus",
+      "startDeg": 30,
+      "endDeg": 60
+    },
+    {
+      "sign": "Gemini",
+      "startDeg": 60,
+      "endDeg": 90
+    },
+    {
+      "sign": "Cancer",
+      "startDeg": 90,
+      "endDeg": 120
+    },
+    {
+      "sign": "Leo",
+      "startDeg": 120,
+      "endDeg": 150
+    },
+    {
+      "sign": "Virgo",
+      "startDeg": 150,
+      "endDeg": 180
+    },
+    {
+      "sign": "Libra",
+      "startDeg": 180,
+      "endDeg": 210
+    },
+    {
+      "sign": "Scorpio",
+      "startDeg": 210,
+      "endDeg": 240
+    },
+    {
+      "sign": "Sagittarius",
+      "startDeg": 240,
+      "endDeg": 270
+    },
+    {
+      "sign": "Capricorn",
+      "startDeg": 270,
+      "endDeg": 300
+    },
+    {
+      "sign": "Aquarius",
+      "startDeg": 300,
+      "endDeg": 330
+    },
+    {
+      "sign": "Pisces",
+      "startDeg": 330,
+      "endDeg": 360
+    }
+  ]
+}
